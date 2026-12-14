@@ -1,4 +1,5 @@
 // Pippa stays Pippa only if every shot repeats her anchors word for word.
+// Timing note: hold each anchor steady from the first frame to the last.
 // The sheet is built before any scene, never improvised mid-story.
 // Voice is recorded first so mouths follow sound, not the reverse.
 // Short clean takes beat long drifting ones every single time.
